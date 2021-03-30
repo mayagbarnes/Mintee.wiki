@@ -32,3 +32,33 @@
 * index on `category`
 * `user_id` references `users`
 * index on `user_id`
+
+## `transactions`
+| column_name   | data_type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `description` | string    | not null, indexed              |
+| `category`    | string    | not null, indexed              |
+| `amount`      | decimal   | not null                       |
+| `date`        | date      | not null                       |
+| `account_id`  | integer   | not null, indexed, foreign key |
+* index on `description`
+* index on `category`
+* `account_id` references `accounts`
+* index on `account_id`
+
+## `investments`
+| column_name    | data_type | details                        |
+|----------------|-----------|--------------------------------|
+| `id`           | integer   | not null, primary key          |
+| `name`         | string    | not null, indexed              |
+| `price`        | decimal   | not null                       |
+| `shares`       | integer   | not null                       |
+| `price_paid`   | decimal   | not null                       |
+| `market_value` | decimal   | not null                       |
+| `change`       | decimal   | not null                       |
+| `account_id`   | integer   | not null, indexed, foreign key |
+
+* index on `name`
+* `account_id` references `accounts`
+* index on `account_id`
