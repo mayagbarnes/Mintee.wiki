@@ -7,7 +7,7 @@
 * Users can try the site with a Demo Login
 * Users cannot use functionality beyond homepage without logging in 
 <br> <br/>
-**3) Dashboard/Account Listings (04/07/2021 - Est. Time 2 days) **
+**3) Dashboard/Account Listings (04/07/2021 - Est. Time 2 days)**
 * Logged in users can see their dashboard of accounts 
 * Logged in users can create, edit, or delete accounts
 <br> <br/>
