@@ -1,7 +1,6 @@
 # Mintee Schema
 
 ## `users`
-
 |   column_name     | data_type | details                   |
 |-------------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -14,8 +13,7 @@
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
-
-
+<br/> 
 ## `accounts`
 | column_name   | data_type | details                        |
 |---------------|-----------|--------------------------------|
@@ -32,7 +30,7 @@
 * index on `category`
 * `user_id` references `users`
 * index on `user_id`
-
+<br/> 
 ## `transactions`
 | column_name   | data_type | details                        |
 |---------------|-----------|--------------------------------|
@@ -46,7 +44,7 @@
 * index on `category`
 * `account_id` references `accounts`
 * index on `account_id`
-
+<br/> 
 ## `investments`
 | column_name    | data_type | details                        |
 |----------------|-----------|--------------------------------|
@@ -58,7 +56,6 @@
 | `market_value` | decimal   | not null                       |
 | `change`       | decimal   | not null                       |
 | `account_id`   | integer   | not null, indexed, foreign key |
-
 * index on `name`
 * `account_id` references `accounts`
 * index on `account_id`
