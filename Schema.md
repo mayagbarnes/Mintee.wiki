@@ -13,7 +13,7 @@
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
-<br/> 
+<br><br/> 
 ## `accounts`
 | column_name   | data_type | details                        |
 |---------------|-----------|--------------------------------|
@@ -30,7 +30,7 @@
 * index on `category`
 * `user_id` references `users`
 * index on `user_id`
-<br/> 
+<br><br/> 
 ## `transactions`
 | column_name   | data_type | details                        |
 |---------------|-----------|--------------------------------|
@@ -44,7 +44,7 @@
 * index on `category`
 * `account_id` references `accounts`
 * index on `account_id`
-<br/> 
+<br><br/> 
 ## `investments`
 | column_name    | data_type | details                        |
 |----------------|-----------|--------------------------------|
