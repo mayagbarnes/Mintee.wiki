@@ -11,7 +11,7 @@
 * Logged in users can see their dashboard of accounts 
 * Logged in users can create, edit, or delete accounts
 
-**4) Transactions Listing & Sorting (04/19/2021 - Est. Time 2 days)**
+**4) Transactions Listing & Sorting (04/9/2021 - Est. Time 2 days)**
 * Logged in users can see the transaction history for their accounts
 * Logged in users can create or edit transactions
 * Logged in users can sort the transactions by date, amount, or category
