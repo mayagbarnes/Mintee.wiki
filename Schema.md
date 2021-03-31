@@ -18,7 +18,7 @@
 | column_name   | data_type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
-| `name`        | string    | not null, indexed, unique      |
+| `account_name`| string    | not null, indexed, unique      |
 | `institution` | string    | not null, indexed              |
 | `category`    | string    | not null, indexed              |
 | `balance`     | decimal   | not null                       |
