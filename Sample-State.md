@@ -1,6 +1,6 @@
 # Sample State
 
-```
+````
 {
   entities: {
     accounts: {
@@ -105,4 +105,4 @@
   },
   session: { currentUserId: 1 }
 }
-```
+````
