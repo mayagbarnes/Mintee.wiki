@@ -1,33 +1,33 @@
 # Frontend Routes
 
 * /
-* Splash
+    * Splash
 
 * /login
-* SessionForm
+    * SessionForm
 
 * /signup
-* SessionForm
+    * SessionForm
 
 * /:userId
-* DashboardComponent
-* AccountIndex
-* AccountIndexItem
+    * DashboardComponent
+    * AccountIndex
+    * AccountIndexItem
 
 * /accounts/new
-* AccountForm
+    * AccountForm
 
 * /:userId/transactions
-* TransactionIndex
-* TransactionIndexItem
+    * TransactionIndex
+    * TransactionIndexItem
 
 * /:userId/transactions/new
-* TransactionForm
+    * TransactionForm
 
 * /:userId/investments
-* InvestmentIndex
-* InvestmentIndexItem
+    * InvestmentIndex
+    * InvestmentIndexItem
 
 * /:userId/investments/new
-* InvestmentForm
+    * InvestmentForm
 
