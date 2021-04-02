@@ -6,7 +6,7 @@
     accounts: {
       1: {
         id: 1,
-        account_name: "Checking Account 1",
+        accountName: "Checking Account 1",
         institution: "Bank of America",
         category: "Cash",
         balance: 1000.00,
@@ -14,7 +14,7 @@
       },
       2: {
         id: 2,
-        account_name: "Mortgage",
+        accountName: "Mortgage",
         institution: "Bank of America",
         category: "Loan",
         balance: -200000.00,
@@ -22,7 +22,7 @@
       },
       3: {
         id: 3,
-        account_name: "Individual Inv Acct",
+        accountName: "Individual Inv Acct",
         institution: "Charles Schwab",
         category: "Investment",
         balance: 50000.00,
@@ -58,31 +58,31 @@
     investments: {
       1: {
         id: 1,
-        inv_name: "Apple",
+        invName: "Apple",
         price: 120.25,
         shares: 25,
-        price_paid: 100.00,
-        market_value: 3006.25,
+        pricePaid: 100.00,
+        marketValue: 3006.25,
         change: 506.25,
         accountId: 25,
       },
       2: {
         id: 1,
-        inv_name: "VOO",
+        invName: "VOO",
         price: 350.50,
         shares: 5,
-        price_paid: 325.00,
-        market_value: 1752.50,
+        pricePaid: 325.00,
+        marketValue: 1752.50,
         change: 127.50,
         accountId: 2,
       },
       3: {
         id: 1,
-        inv_name: "401k",
+        invName: "401k",
         price: 0,
         shares: 0,
-        price_paid: 0,
-        market_value: 7500.00,
+        pricePaid: 0,
+        marketValue: 7500.00,
         change: 7500.00,
         accountId: 46,
       }
