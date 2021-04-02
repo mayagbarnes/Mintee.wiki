@@ -9,7 +9,7 @@
 * `/signup`
     * `SessionForm`
 
-* `/:userId`
+* `/dashboard `
     * `DashboardComponent`
     * `AccountIndex`
     * `AccountIndexItem`
@@ -17,17 +17,17 @@
 * `/accounts/new`
     * `AccountForm`
 
-* `/:userId/transactions`
+* `/transactions`
     * `TransactionIndex`
     * `TransactionIndexItem`
 
-* `/:userId/transactions/new`
+* `/transactions/new`
     * `TransactionForm`
 
-* `/:userId/investments`
+* `/investments`
     * `InvestmentIndex`
     * `InvestmentIndexItem`
 
-* `/:userId/investments/new`
+* `/investments/new`
     * `InvestmentForm`
 
