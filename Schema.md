@@ -53,8 +53,6 @@
 | `price`        | decimal   | not null                       |
 | `shares`       | integer   | not null                       |
 | `price_paid`   | decimal   | not null                       |
-| `market_value` | decimal   | not null                       |
-| `change`       | decimal   | not null                       |
 | `account_id`   | integer   | not null, indexed, foreign key |
 * index on `name`
 * `account_id` references `accounts`
