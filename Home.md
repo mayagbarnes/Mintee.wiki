@@ -3,3 +3,5 @@
 * [MVP Features List](https://github.com/mayagbarnes/Mintee/wiki/MVP-List)
 * [Schema](https://github.com/mayagbarnes/Mintee/wiki/Schema)
 * [Sample State](https://github.com/mayagbarnes/Mintee/wiki/Sample-State)
+* [Frontend Routes](https://github.com/mayagbarnes/Mintee/wiki/Frontend-Routes)
+* [Backend Routes](https://github.com/mayagbarnes/Mintee/wiki/Backend-Routes)
