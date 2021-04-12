@@ -14,7 +14,7 @@
 **4) Transactions Listing & Sorting (04/09/2021 - Est. Time 2 days)**
 * Logged in users can see the transaction history for their accounts
 * Logged in users can create or edit transactions
-* Logged in users can sort the transactions by date, amount, or category
+* Logged in users can sort the transactions by date, description, category or amount
 
 **5) Transactions Search (04/13/2021 - Est. Time 1 days)**
 * Logged in users can search their transactions by their descriptions 
