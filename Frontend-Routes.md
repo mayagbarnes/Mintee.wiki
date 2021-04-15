@@ -10,24 +10,18 @@
     * `SessionForm`
 
 * `/dashboard `
-    * `DashboardComponent`
+    * `Dashboard`
     * `AccountIndex`
     * `AccountIndexItem`
-
-* `/accounts/new`
     * `AccountForm`
 
 * `/transactions`
     * `TransactionIndex`
     * `TransactionIndexItem`
-
-* `/transactions/new`
     * `TransactionForm`
 
 * `/investments`
     * `InvestmentIndex`
     * `InvestmentIndexItem`
-
-* `/investments/new`
     * `InvestmentForm`
 
