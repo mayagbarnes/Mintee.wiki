@@ -55,6 +55,16 @@
         accountId: 4,
       }
     },
+    filteredTran: {
+      2: {
+        id: 2,
+        description: "July Mortgage Payment",
+        category: "Home",
+        amount: -2000.00,
+        date: 7/1/2021,
+        accountId: 12,
+      }
+    },
     investments: {
       1: {
         id: 1,
@@ -87,22 +97,42 @@
         accountId: 46,
       }
     },
+    filteredInv: {
+      1: {
+        id: 1,
+        invName: "Apple",
+        price: 120.25,
+        shares: 25,
+        pricePaid: 100.00,
+        marketValue: 3006.25,
+        change: 506.25,
+        accountId: 25,
+      },
+      3: {
+        id: 1,
+        invName: "401k",
+        price: 0,
+        shares: 0,
+        pricePaid: 0,
+        marketValue: 7500.00,
+        change: 7500.00,
+        accountId: 46,
+      }
+    },
     users: {
       3: {
         id: 3,
-        username: "budgeter"       
-      },
-      7: {
-        id: 7,
-        username: "mintloverr"
+        username: "DemoLogin"       
       }
     },
   },
   errors: {
-    login: ["Hmm. That didn't work. Incorrect username/password"],
-    accountForm: ["Account category must be selected from dropdown menu"],
-    transactionForm: ["Transaction description cannot be blank"]
+    accounts: ["Balance can't be blank"],
+    investments: ["Invalid Ticker"],
+    session: ["Invalid username/password"],
+    transactions: ["Description can't be blank"]
   },
-  session: { currentUserId: 1 }
+  session: { id: 1 },
+  modal: { type: "Add" }
 }
 ```
