@@ -1,3 +1,7 @@
+Welcome to the Mintee Wiki!
+
+Mintee is an financial management site where you can track all of your accounts, their transactions, and investments.
+
 # Mintee Design Documents
 
 **Project Link: [Mintee](https://mintee.herokuapp.com/#/)**
