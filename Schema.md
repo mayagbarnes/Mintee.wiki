@@ -26,8 +26,8 @@
 * index on `name, unique: true`
 * index on `institution`
 * index on `category`
-* `user_id` references `users`
 * index on `user_id`
+* `user_id` references `users`
 <br><br/> 
 ## `transactions`
 | column_name   | data_type | details                        |
@@ -40,18 +40,19 @@
 | `account_id`  | integer   | not null, indexed, foreign key |
 * index on `description`
 * index on `category`
-* `account_id` references `accounts`
 * index on `account_id`
+* `account_id` references `accounts`
 <br><br/> 
 ## `investments`
 | column_name    | data_type | details                        |
 |----------------|-----------|--------------------------------|
 | `id`           | integer   | not null, primary key          |
 | `name`         | string    | not null, indexed              |
-| `price`        | decimal   | not null                       |
+| `ticker`       | string    | not null, indexed              |
 | `shares`       | integer   | not null                       |
 | `price_paid`   | decimal   | not null                       |
 | `account_id`   | integer   | not null, indexed, foreign key |
 * index on `name`
-* `account_id` references `accounts`
 * index on `account_id`
+* `account_id` references `accounts`
+* index on `ticker`
