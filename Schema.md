@@ -53,6 +53,6 @@
 | `price_paid`   | decimal   | not null                       |
 | `account_id`   | integer   | not null, indexed, foreign key |
 * index on `name`
+* index on `ticker`
 * index on `account_id`
 * `account_id` references `accounts`
-* index on `ticker`
